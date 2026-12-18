@@ -1,0 +1,19 @@
+--- Stage 5: Engineering Decision Triangle (Slide 14) ---
+User A (5000 followers, low activity) Score: 2503.20
+User B (800 followers, high activity) Score: 800.00
+Logic verified: The triangle accounts for factors beyond just follower count.
+
+--- Stage 5: Publish Metrics ---
+Post: post_norm    | Author: author_normal  | Celebrity: False | Followers: 11  | Writes: 12
+Post: post_celeb   | Author: celeb_1        | Celebrity: True  | Followers: 0   | Writes: 1
+Post: post_lazy    | Author: author_lazy    | Celebrity: False | Followers: 11  | Writes: 12
+Post: post_norm    | Author: author_normal  | Celebrity: False | Followers: 11  | Writes: 12
+Post: post_old     | Author: author_normal  | Celebrity: False | Followers: 11  | Writes: 12
+
+--- Stage 5: Read Metrics and Verification ---
+Feed IDs: ['post_celeb', 'post_norm', 'post_lazy']
+DB Reads -> Feed: 3 | Celebrity: 3
+Rows Fetched: 3 | Time: 10.68ms
+Graceful Degradation Triggered: False
+
+[SUCCESS] All Stage 5 correctness tests passed.
